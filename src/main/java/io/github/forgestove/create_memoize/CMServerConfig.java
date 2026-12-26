@@ -2,7 +2,7 @@ package io.github.forgestove.create_memoize;
 import io.github.forgestove.flexconfig.api.ConfigType;
 import io.github.forgestove.flexconfig.api.annotation.Category;
 import io.github.forgestove.flexconfig.api.annotation.Config;
-@Config(value = CM.ID, type = ConfigType.SERVER)
+@Config(id = CM.ID, type = ConfigType.SERVER)
 public class CMServerConfig {
 	@Category public Vanilla vanilla = new Vanilla();
 	@Category public Create create = new Create();
